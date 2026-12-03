@@ -20,7 +20,8 @@ Started as a small inconvenience for manually typing NASM/GAS and linking.
 
 ## Installation
 
-Right now, You have to clone the repo, chmod the file, and optionaly put it in the /usr/bin directory.
+Right now, You have to clone the repo, chmod the file, and optionaly put it
+in the /usr/bin directory for ease of use.
 
 ## Usage
 
